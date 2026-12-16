@@ -34,7 +34,7 @@ border-radius:4px;
 <div class="instructions">
 <h3>real terminal instructions:</h3>
 <p>to do this on your actual computer terminal,type:</p>
-<code><strong>telnet telehack.com</strong></code>(on your remote host IP)
+<code><strong>telnet mahasri.com</strong></code>(on your remote host IP)
 </div>
 <!--simulated telnet UI-->
 <div class="terminal">
