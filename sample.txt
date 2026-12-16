@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UFT-8">
+<meta name="viewport"content="width=device-width,initial-scale=1.0">
+<title>telnet session simulator</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+background-color:#f4f4f9;
+padding:20px;
+}
+.terminal{
+background-color:#000;
+color:#00f00;
+font-family:'courier new',courier,monospace;
+padding:20px;
+border-radius:5px;
+max-width:600px;
+margin:20px auto;
+box shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+.instructions{
+max-width:600px;
+margin:0 auto 20px auto;
+background:#fff;
+padding:15px;
+border-left:5px solid#007BFF;
+border-radius:4px;
+}
+</style>
+</head>
+<body>
+<div class="instructions">
+<h3>real terminal instructions:</h3>
+<p>to do this on your actual computer terminal,type:</p>
+<code><strong>telnet telehack.com</strong></code>(on your remote host IP)
+</div>
+<!--simulated telnet UI-->
+<div class="terminal">
+<p>$telnet 192.168.1.50 23</p>
+<p>connecting to 192.168.1.50...</p>
+<p>escape character is'^]'.</p>
+<p>====================================</p>
+<p>welcome to remote host ubuntu24.04</p>
+<p>===================================</p>
+<p>login:admin</p>
+<p>password:*******</p>
+<p>last login:sat jul 18 19:00:22 2026</p>
+<br>
+<p>admin@remote-host:~$<strong>ls-la</strong></p>
+<p>drwr-xr-x 2 admin admin 4096 jul 18 12:00.</p>
+<p>drwr-xr-x 3 admin admin 4096 jul 18 12:00..</p>
+<p>-rw-r--r-- 1 admin admin 22 jul 18 12:00index.html</p>
+<br>
+<p>admin@remote-host:~$<strong>exit</strong></p>
+<p>connection closer by foreign host.</p>
+</div>
+</body>
+</html>
